@@ -15,8 +15,8 @@ public class MiPrimerHilo {
 
     public static void main(String[] args) {
         
-        MiHilo h1 = new MiHilo("Hilo Mathias qué alegría verte");
-        MiHilo h2 = new MiHilo("Hilo Alejandro que risa te da");
+        MiHilo h1 = new MiHilo("Hilo Manuel");
+        MiHilo h2 = new MiHilo("Hilo Pedro");
 
         h1.start();
         h2.start();
